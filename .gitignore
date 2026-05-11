@@ -1,0 +1,8 @@
+backend/mmat.db
+backend/__pycache__/
+backend/*.pyc
+frontend/node_modules/
+frontend/dist/
+frontend/tsconfig.tsbuildinfo
+.env
+*.env.local

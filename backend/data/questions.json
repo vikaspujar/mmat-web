@@ -1,0 +1,5280 @@
+{
+  "sdlc": {
+    "tab_id": "sdlc",
+    "tab_name": "Mainframe SDLC",
+    "questions": [
+      {
+        "category": "Mainframe Devlopment Lifecycle",
+        "question_number": "1",
+        "question": "Number of releases per month - On an average? ( Major, Minor, Enhancements)",
+        "options": [
+          "Not Applicable",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          ">5"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.5,
+          "4": 0.75,
+          "5": 0.75,
+          ">5": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe Devlopment Lifecycle",
+        "question_number": "2",
+        "question": "How many hours per release does the team spend on manual code merge?",
+        "options": [
+          "Not Applicable",
+          "<100",
+          "100-200",
+          "200-300",
+          ">300"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "<100": 1,
+          "100-200": 0.75,
+          "200-300": 0.5,
+          ">300": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe Devlopment Lifecycle",
+        "question_number": "3",
+        "question": "The code analysis or impact analysis is manual or automated",
+        "options": [
+          "Not Applicable",
+          "Manual",
+          "Automated"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "Manual": 0,
+          "Automated": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe Devlopment Lifecycle",
+        "question_number": "4",
+        "question": "Code Merge: manual or automated?",
+        "options": [
+          "Not Applicable",
+          "Manual",
+          "Automated"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "Manual": 0,
+          "Automated": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe Devlopment Lifecycle",
+        "question_number": "5",
+        "question": "Total Number of Development Hours on Average Per Release? ( In hours)",
+        "options": [
+          "Not Applicable",
+          "<500",
+          "500-1000",
+          "1000-1500",
+          "1500-2000",
+          ">2000"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "<500": 0.25,
+          "500-1000": 0.5,
+          "1000-1500": 0.75,
+          "1500-2000": 0.75,
+          ">2000": 1
+        },
+        "default_weightage": "Low"
+      },
+      {
+        "category": "Mainframe Devlopment Lifecycle",
+        "question_number": "6",
+        "question": "How many times per month does the development team compile code in the development environment? (In hours)",
+        "options": [
+          "Not Applicable",
+          "<100",
+          "100-200",
+          "200-300",
+          "300-400",
+          "400-500",
+          ">500"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "<100": 0.5,
+          "100-200": 0.5,
+          "200-300": 0.25,
+          "300-400": 0.25,
+          "400-500": 0.25,
+          ">500": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe Devlopment Lifecycle",
+        "question_number": "7",
+        "question": "How much effort is spent by developers to create unit test data on average? (In hours)",
+        "options": [
+          "Not Applicable",
+          "<100",
+          "100-200",
+          "200-300",
+          "300-400"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "<100": 1,
+          "100-200": 0.75,
+          "200-300": 0.5,
+          "300-400": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe Devlopment Lifecycle",
+        "question_number": "8",
+        "question": "How many hours on average are spent on rework (due to peer review , defects etc ) including retest per release?",
+        "options": [
+          "Not Applicable",
+          "<100",
+          "100-200",
+          "200-300",
+          "300-400",
+          ">400"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "<100": 1,
+          "100-200": 0.75,
+          "200-300": 0.5,
+          "300-400": 0.25,
+          ">400": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe Devlopment Lifecycle",
+        "question_number": "9",
+        "question": "Which software development methodology is used to build mainframe applications?",
+        "options": [
+          "Not Applicable",
+          "Agile",
+          "Waterfall",
+          "Hybrid Agile"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "Agile": 2,
+          "Waterfall": -1,
+          "Hybrid Agile": 0.5
+        },
+        "default_weightage": "Low"
+      },
+      {
+        "category": "Mainframe Testing Lifecycle",
+        "question_number": "10",
+        "question": "How many hours per month on average are spent on unit testing?",
+        "options": [
+          "Not Applicable",
+          "<100",
+          "100-200",
+          "200-300",
+          "300-400",
+          "400-500",
+          ">500"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "<100": 0.25,
+          "100-200": 0.5,
+          "200-300": 0.5,
+          "300-400": 0.75,
+          "400-500": 0.75,
+          ">500": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe Testing Lifecycle",
+        "question_number": "11",
+        "question": "How many hours per month on average are spent on system or integration testing?",
+        "options": [
+          "Not Applicable",
+          "<100",
+          "100-200",
+          "200-300",
+          "300-400",
+          "400-500",
+          ">500"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "<100": 0.25,
+          "100-200": 0.5,
+          "200-300": 0.5,
+          "300-400": 0.75,
+          "400-500": 0.75,
+          ">500": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe Testing Lifecycle",
+        "question_number": "12",
+        "question": "Would it be typical to have delays in planned assembly and integration tests across different applications with third party interfaces?",
+        "options": [
+          "Not Applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "Yes": 0,
+          "No": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe Testing Lifecycle",
+        "question_number": "13",
+        "question": "The root cause of defects discovered in production as a result of missed or lack of unit testing( Ex Total release defects 100 and unit test 10, then 10%)",
+        "options": [
+          "Not Applicable",
+          "<10%",
+          "10-20%",
+          "20-30%",
+          "30-40%",
+          ">50%"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "<10%": 1,
+          "10-20%": 0.75,
+          "20-30%": 0.75,
+          "30-40%": 0.5,
+          ">50%": 0
+        },
+        "default_weightage": "Low"
+      },
+      {
+        "category": "Mainframe Testing Lifecycle",
+        "question_number": "14",
+        "question": "The root cause of defects discovered in production as a result of missed or lack of SIT ( Ex Total release defects 100 and SIT test 10, then 10%)",
+        "options": [
+          "Not Applicable",
+          "<10%",
+          "10-20%",
+          "20-30%",
+          "30-40%",
+          ">50%"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "<10%": 1,
+          "10-20%": 0.75,
+          "20-30%": 0.75,
+          "30-40%": 0.5,
+          ">50%": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe Deployment",
+        "question_number": "15",
+        "question": "How many hours per month on average does it take to do manual work for the deployments ?",
+        "options": [
+          "Not Applicable",
+          "<100",
+          "100-200",
+          "200-300",
+          "300-400",
+          "400-500",
+          ">500"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "<100": 1,
+          "100-200": 0.75,
+          "200-300": 0.5,
+          "300-400": 0.25,
+          "400-500": 0.25,
+          ">500": 0
+        },
+        "default_weightage": "Medium"
+      },
+      {
+        "category": "Mainframe Deployment",
+        "question_number": "16",
+        "question": "Frequency of deployments to mainframe environments ( INT,UAT,CAT, PROD) per month?",
+        "options": [
+          "Not Applicable",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          ">5"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "1": 0,
+          "2": 0.25,
+          "3": 0.5,
+          "4": 0.75,
+          "5": 0.75,
+          ">5": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe Deployment",
+        "question_number": "17",
+        "question": "Deployments are manual or automated?",
+        "options": [
+          "Not Applicable",
+          "Manual",
+          "Automated"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "Manual": 0,
+          "Automated": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe Deployment",
+        "question_number": "18",
+        "question": "If automated which tool is used?",
+        "options": [
+          "Not Applicable",
+          "Urban Code Deploy",
+          "Ansible",
+          "Custom Scripts"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "Urban Code Deploy": 1,
+          "Ansible": 2,
+          "Custom Scripts": 0.5
+        },
+        "default_weightage": "Medium"
+      },
+      {
+        "category": "Mainframe Development Challenges (Please identify top challenges the mainframe delivery teams face on regular bases, 1 being highest, 11 being lowest)",
+        "question_number": "19",
+        "question": "Limited Test Environments (creating a new test environment is not easy, and it is costly)",
+        "options": [
+          "Not Applicable",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "1": 0,
+          "2": 0,
+          "3": 0.75,
+          "4": 0.75,
+          "5": 0.5,
+          "6": 0.5,
+          "7": 0.75,
+          "8": 0.75,
+          "9": 0.75,
+          "10": 1,
+          "11": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe Development Challenges (Please identify top challenges the mainframe delivery teams face on regular bases, 1 being highest, 11 being lowest)",
+        "question_number": "20",
+        "question": "Lack of Test Automation (we test our programs manually, with lots of manual review and approval in-between phases)",
+        "options": [
+          "Not Applicable",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "1": 0,
+          "2": 0,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.5,
+          "6": 0.5,
+          "7": 0.75,
+          "8": 0.75,
+          "9": 0.75,
+          "10": 1,
+          "11": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe Development Challenges (Please identify top challenges the mainframe delivery teams face on regular bases, 1 being highest, 11 being lowest)",
+        "question_number": "21",
+        "question": "Integration of Mainframe applications with Cloud(the mainframe applications are monolith and integration with cloud world is challenging)",
+        "options": [
+          "Not Applicable",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "1": 0,
+          "2": 0,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.5,
+          "6": 0.5,
+          "7": 0.75,
+          "8": 0.75,
+          "9": 0.75,
+          "10": 1,
+          "11": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe Development Challenges (Please identify top challenges the mainframe delivery teams face on regular bases, 1 being highest, 11 being lowest)",
+        "question_number": "22",
+        "question": "Disconnected Teams (Development and Operations team work in isolation with little to no interaction)",
+        "options": [
+          "Not Applicable",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "1": 0,
+          "2": 0,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.5,
+          "6": 0.5,
+          "7": 0.75,
+          "8": 0.75,
+          "9": 0.75,
+          "10": 1,
+          "11": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe Development Challenges (Please identify top challenges the mainframe delivery teams face on regular bases, 1 being highest, 11 being lowest)",
+        "question_number": "23",
+        "question": "Inability to keep up with digital disruption (In a multi-tiered system, the mainframe team usually delivers last)",
+        "options": [
+          "Not Applicable",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "1": 0,
+          "2": 0,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.5,
+          "6": 0.5,
+          "7": 0.75,
+          "8": 0.75,
+          "9": 0.75,
+          "10": 1,
+          "11": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe Development Challenges (Please identify top challenges the mainframe delivery teams face on regular bases, 1 being highest, 11 being lowest)",
+        "question_number": "24",
+        "question": "Code Change Paralysis (It is very difficult to apply code changes on big programs.  The impact is too complex to allow quick code changes.)",
+        "options": [
+          "Not Applicable",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "1": 0,
+          "2": 0,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.5,
+          "6": 0.5,
+          "7": 0.75,
+          "8": 0.75,
+          "9": 0.75,
+          "10": 1,
+          "11": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe Development Challenges (Please identify top challenges the mainframe delivery teams face on regular bases, 1 being highest, 11 being lowest)",
+        "question_number": "25",
+        "question": "Resistance to Change (We've been doing this process and way of coding for a long time and it works for us.)",
+        "options": [
+          "Not Applicable",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "1": 0,
+          "2": 0,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.5,
+          "6": 0.5,
+          "7": 0.75,
+          "8": 0.75,
+          "9": 0.75,
+          "10": 1,
+          "11": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe Development Challenges (Please identify top challenges the mainframe delivery teams face on regular bases, 1 being highest, 11 being lowest)",
+        "question_number": "26",
+        "question": "Undocumented Interfaces (Documents are not up to date, making references to interfaces or program updates unreliable)",
+        "options": [
+          "Not Applicable",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "1": 0,
+          "2": 0,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.5,
+          "6": 0.5,
+          "7": 0.75,
+          "8": 0.75,
+          "9": 0.75,
+          "10": 1,
+          "11": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe Development Challenges (Please identify top challenges the mainframe delivery teams face on regular bases, 1 being highest, 11 being lowest)",
+        "question_number": "27",
+        "question": "Antiquated Development Practices (We've been using the waterfall, big-bang approach ever since)",
+        "options": [
+          "Not Applicable",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "1": 0,
+          "2": 0,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.5,
+          "6": 0.5,
+          "7": 0.75,
+          "8": 0.75,
+          "9": 0.75,
+          "10": 1,
+          "11": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe Development Challenges (Please identify top challenges the mainframe delivery teams face on regular bases, 1 being highest, 11 being lowest)",
+        "question_number": "28",
+        "question": "Tightly integrated /  coupled Applications (We have programs that are big and monolithic.  Related subprograms can only work on this one big main program.)",
+        "options": [
+          "Not Applicable",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "1": 0,
+          "2": 0,
+          "3": 0.25,
+          "4": 0.25,
+          "5": 0.5,
+          "6": 0.5,
+          "7": 0.75,
+          "8": 0.75,
+          "9": 0.75,
+          "10": 1,
+          "11": 1
+        },
+        "default_weightage": "High"
+      }
+    ]
+  },
+  "infrastructure": {
+    "tab_id": "infrastructure",
+    "tab_name": "Mainframe Infrastructure",
+    "questions": [
+      {
+        "category": "Mainframe LPAR, Infra Details",
+        "question_number": "1",
+        "question": "What is the MIPS usage on mainframe for all productions LPAR's ? ( per year)",
+        "options": [
+          "Not Applicable",
+          "<1000",
+          "1000-3000",
+          "3000-5000",
+          "5000-10000",
+          "10000-15000",
+          ">15000"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "<1000": 0,
+          "1000-3000": 0.25,
+          "3000-5000": 0.25,
+          "5000-10000": 0.5,
+          "10000-15000": 0.75,
+          ">15000": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe LPAR, Infra Details",
+        "question_number": "2",
+        "question": "Type of operating system running on mainframe server(z Hardware)?",
+        "options": [
+          "Not Applicable",
+          "zOS",
+          "zOS & zLinux",
+          "zOS & zTPF",
+          "zOS & zVSE",
+          "zTPF",
+          "zLinux",
+          "zVSE"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "zOS": 0.75,
+          "zOS & zLinux": 0.75,
+          "zOS & zTPF": 0.5,
+          "zOS & zVSE": 0.5,
+          "zTPF": 0.25,
+          "zLinux": 2,
+          "zVSE": 0.25
+        },
+        "default_weightage": "Low"
+      },
+      {
+        "category": "Mainframe LPAR, Infra Details",
+        "question_number": "3",
+        "question": "Type of mainframe virtulization in use?",
+        "options": [
+          "Not Applicable",
+          "Type 1 (PRSM)",
+          "Type 2 (zVM)"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "Type 1 (PRSM)": 1,
+          "Type 2 (zVM)": 0.75
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe LPAR, Infra Details",
+        "question_number": "4",
+        "question": "Provide number of LPAR's on Mainframe?",
+        "options": [
+          "Not Applicable",
+          "1 to 10",
+          "10 to 20",
+          "20 to 30",
+          "30 to 40",
+          "40 to 50",
+          "> 50"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "1 to 10": 1,
+          "10 to 20": 0.75,
+          "20 to 30": 0.5,
+          "30 to 40": 0.5,
+          "40 to 50": 0.25,
+          "> 50": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe LPAR, Infra Details",
+        "question_number": "5",
+        "question": "Provide number of cores per LPAR?",
+        "options": [
+          "Not Applicable",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          ">5"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.5,
+          "4": 0.5,
+          "5": 0.75,
+          ">5": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe LPAR, Infra Details",
+        "question_number": "6",
+        "question": "Are zIIP engines in use and how many?",
+        "options": [
+          "Not Applicable",
+          "<5",
+          "5 to 10",
+          "10 to 20",
+          "20 to 30",
+          "30 to 40",
+          "> 40"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "<5": 0.25,
+          "5 to 10": 0.25,
+          "10 to 20": 0.5,
+          "20 to 30": 0.75,
+          "30 to 40": 0.75,
+          "> 40": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe LPAR, Infra Details",
+        "question_number": "7",
+        "question": "zIIP ( z Integrated Processor) leveraged to offload workload from core CPU",
+        "options": [
+          "Not Applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe LPAR, Infra Details",
+        "question_number": "8",
+        "question": "Mainframe sever located in which geography?",
+        "options": [
+          "Not Applicable",
+          "NA-East",
+          "NA-West",
+          "NA-North",
+          "NA-South",
+          "Latin America",
+          "Europe",
+          "APAC"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "NA-East": 1,
+          "NA-West": 1,
+          "NA-North": 1,
+          "NA-South": 1,
+          "Latin America": 0.75,
+          "Europe": 1,
+          "APAC": 0.75
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe LPAR, Infra Details",
+        "question_number": "9",
+        "question": "Is there a DR (Disaster recovery) mainframe?",
+        "options": [
+          "Not Applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe LPAR, Infra Details",
+        "question_number": "10",
+        "question": "Pricing or commercial structure of mainframe ( R4HA, TFP etc)",
+        "options": [
+          "Not Applicable",
+          "Not Known",
+          "R4HA",
+          "Tailor Fit Pricing",
+          "Hosted - Vendor pricing"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "Not Known": "NA",
+          "R4HA": 0.25,
+          "Tailor Fit Pricing": 1,
+          "Hosted - Vendor pricing": 0.75
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe LPAR, Infra Details",
+        "question_number": "11",
+        "question": "How often is the development and testing environment refreshed each year?",
+        "options": [
+          "Not Applicable",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          ">5"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "1": 0.25,
+          "2": 0.5,
+          "3": 0.75,
+          "4": 1,
+          "5": 1,
+          ">5": 0.75
+        },
+        "default_weightage": "Medium"
+      },
+      {
+        "category": "Mainframe LPAR, Infra Details",
+        "question_number": "12",
+        "question": "How many hours does it take to do a manual environment refresh ? Ex: Configure a Dev or Int region with data refresh.",
+        "options": [
+          "Not Applicable",
+          "<100",
+          "100-200",
+          "200-300",
+          ">300"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "<100": 1,
+          "100-200": 0.75,
+          "200-300": 0.5,
+          ">300": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe LPAR, Infra Details",
+        "question_number": "13",
+        "question": "Hosted or Owned Mainframe",
+        "options": [
+          "Not Applicable",
+          "Owned",
+          "Hosted"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "Owned": 0.75,
+          "Hosted": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe LPAR, Infra Details",
+        "question_number": "14",
+        "question": "Is 'mainframe as a service' facility used? From vendors like IBM-Kyndrl , Ensono",
+        "options": [
+          "Not Applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe LPAR, Infra Details",
+        "question_number": "15",
+        "question": "When is the next hardware renewal? ( In Years)",
+        "options": [
+          "Not Applicable",
+          "<1",
+          "2",
+          "3",
+          "4",
+          "5",
+          ">5"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "<1": 1,
+          "2": 1,
+          "3": 1,
+          "4": 1,
+          "5": 1,
+          ">5": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe LPAR, Infra Details",
+        "question_number": "16",
+        "question": "Is there a plan to downsize or shut down data centers in the near future?",
+        "options": [
+          "Not Applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "Yes": 1,
+          "No": 0.5
+        },
+        "default_weightage": "Low"
+      },
+      {
+        "category": "Mainframe Version",
+        "question_number": "17",
+        "question": "Which mainframe hardware version is in use? z 13,14,15,16",
+        "options": [
+          "Not Applicable",
+          "Z11",
+          "Z12",
+          "Z13",
+          "Z14",
+          "Z15",
+          "Z16"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "Z11": 0,
+          "Z12": 0.25,
+          "Z13": 0.5,
+          "Z14": 0.75,
+          "Z15": 2,
+          "Z16": 3
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe Version",
+        "question_number": "18",
+        "question": "How many mainframe servers(boxes) are in use?",
+        "options": [
+          "Not Applicable",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          ">5"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "1": 0.5,
+          "2": 0.75,
+          "3": 0.75,
+          "4": 1,
+          "5": 1,
+          ">5": 2
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe Version",
+        "question_number": "19",
+        "question": "Is it a Sysplex Configuration?",
+        "options": [
+          "Not Applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe Environments Number of LPAR'S",
+        "question_number": "20",
+        "question": "Number of Development LPAR's in use?",
+        "options": [
+          "Not Applicable",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          ">5"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.5,
+          "4": 0.5,
+          "5": 0.75,
+          ">5": 1
+        },
+        "default_weightage": "Medium"
+      },
+      {
+        "category": "Mainframe Environments Number of LPAR'S",
+        "question_number": "21",
+        "question": "Number of Integration test LPAR's in use?",
+        "options": [
+          "Not Applicable",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          ">5"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.5,
+          "4": 0.5,
+          "5": 0.75,
+          ">5": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe Environments Number of LPAR'S",
+        "question_number": "22",
+        "question": "Number of System Test LPAR's in use?",
+        "options": [
+          "Not Applicable",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          ">5"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.5,
+          "4": 0.5,
+          "5": 0.75,
+          ">5": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe Environments Number of LPAR'S",
+        "question_number": "23",
+        "question": "Number of UAT LPAR's in use?",
+        "options": [
+          "Not Applicable",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          ">5"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.5,
+          "4": 0.5,
+          "5": 0.75,
+          ">5": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe Environments Number of LPAR'S",
+        "question_number": "24",
+        "question": "Number of Production LPAR's in use?",
+        "options": [
+          "Not Applicable",
+          "1",
+          "2",
+          "3",
+          "4",
+          "5",
+          ">5"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "1": 0.25,
+          "2": 0.25,
+          "3": 0.5,
+          "4": 0.5,
+          "5": 0.75,
+          ">5": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe Environments MIPS Usage",
+        "question_number": "25",
+        "question": "Development MIPS Usage in numbers?",
+        "options": [
+          "Not Applicable",
+          "<250",
+          "250-500",
+          "500-1000",
+          ">1000"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "<250": 0.25,
+          "250-500": 0.5,
+          "500-1000": 0.75,
+          ">1000": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe Environments MIPS Usage",
+        "question_number": "26",
+        "question": "Integration Test MIPS Usage in numbers?",
+        "options": [
+          "Not Applicable",
+          "<250",
+          "250-500",
+          "500-1000",
+          ">1000"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "<250": 0.25,
+          "250-500": 0.5,
+          "500-1000": 0.75,
+          ">1000": 1
+        },
+        "default_weightage": "Low"
+      },
+      {
+        "category": "Mainframe Environments MIPS Usage",
+        "question_number": "27",
+        "question": "System Test MIPS Usage in numbers?",
+        "options": [
+          "Not Applicable",
+          "<250",
+          "250-500",
+          "500-1000",
+          ">1000"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "<250": 0.25,
+          "250-500": 0.5,
+          "500-1000": 0.75,
+          ">1000": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe Environments MIPS Usage",
+        "question_number": "28",
+        "question": "UAT MIPS Usage in numbers?",
+        "options": [
+          "Not Applicable",
+          "<1000",
+          "1000-3000",
+          "3000-5000",
+          "5000-10000",
+          "10000-15000",
+          ">15000"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "<1000": 0,
+          "1000-3000": 0.25,
+          "3000-5000": 0.25,
+          "5000-10000": 0.5,
+          "10000-15000": 0.75,
+          ">15000": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe Environments MIPS Usage",
+        "question_number": "29",
+        "question": "Production MIPS Usage in numbers? ( For all LPAR's)",
+        "options": [
+          "Not Applicable",
+          "<1000",
+          "1000-3000",
+          "3000-5000",
+          "5000-10000",
+          "10000-15000",
+          ">15000"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "<1000": 0,
+          "1000-3000": 0.25,
+          "3000-5000": 0.25,
+          "5000-10000": 0.5,
+          "10000-15000": 0.75,
+          ">15000": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe Environment Data Size",
+        "question_number": "30",
+        "question": "Development LPAR's Data size in TB(DB and File System)",
+        "options": [
+          "Not Applicable",
+          "<10",
+          "10-25",
+          "25-50",
+          "50-100",
+          "100-250",
+          ">250"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "<10": 0.5,
+          "10-25": 1,
+          "25-50": 0.75,
+          "50-100": 0.5,
+          "100-250": 0.25,
+          ">250": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe Environment Data Size",
+        "question_number": "31",
+        "question": "Integration test LPAR's Data size in TB(DB and File System)",
+        "options": [
+          "Not Applicable",
+          "<10",
+          "10-25",
+          "25-50",
+          "50-100",
+          "100-250",
+          ">250"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "<10": 0.25,
+          "10-25": 0.5,
+          "25-50": 0.5,
+          "50-100": 0.75,
+          "100-250": 1,
+          ">250": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe Environment Data Size",
+        "question_number": "32",
+        "question": "System test LPAR's Data size in TB(DB and File System)",
+        "options": [
+          "Not Applicable",
+          "<10",
+          "10-25",
+          "25-50",
+          "50-100",
+          "100-250",
+          ">250"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "<10": 0.25,
+          "10-25": 0.5,
+          "25-50": 0.5,
+          "50-100": 0.75,
+          "100-250": 1,
+          ">250": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe Environment Data Size",
+        "question_number": "33",
+        "question": "UAT  LPAR's Data size in TB(DB and File System)",
+        "options": [
+          "Not Applicable",
+          "<10",
+          "10-25",
+          "25-50",
+          "50-100",
+          "100-250",
+          ">250"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "<10": 0.25,
+          "10-25": 0.5,
+          "25-50": 0.5,
+          "50-100": 0.75,
+          "100-250": 1,
+          ">250": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Mainframe Environment Data Size",
+        "question_number": "34",
+        "question": "Production  LPAR's Data size in TB(DB and File System)",
+        "options": [
+          "Not Applicable",
+          "<100",
+          "100-250",
+          "250-500",
+          "500-750",
+          "750-1000",
+          ">1000"
+        ],
+        "scoring": {
+          "Not Applicable": "NA",
+          "<100": 0.25,
+          "100-250": 0.5,
+          "250-500": 0.5,
+          "500-750": 0.75,
+          "750-1000": 1,
+          ">1000": 1
+        },
+        "default_weightage": "Low"
+      }
+    ]
+  },
+  "tools": {
+    "tab_id": "tools",
+    "tab_name": "Mainframe Tools and Utilities",
+    "questions": [
+      {
+        "category": "Programming Languages and Versions",
+        "question_number": "1",
+        "question": "Version of COBOL in use ?",
+        "options": [
+          "Not applicable",
+          "3.x",
+          "4.x",
+          "5.x",
+          "6.x"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "3.x": -2,
+          "4.x": 0.5,
+          "5.x": 2,
+          "6.x": 3
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Programming Languages and Versions",
+        "question_number": "2",
+        "question": "Version of PL/1 in use?",
+        "options": [
+          "Not applicable",
+          "2.x",
+          "3.x",
+          "4.x",
+          "5.x",
+          "6.x"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "2.x": 0.25,
+          "3.x": 0.25,
+          "4.x": 0.5,
+          "5.x": 0.75,
+          "6.x": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Programming Languages and Versions",
+        "question_number": "3",
+        "question": "Is Assembler used to build applications?",
+        "options": [
+          "Not applicable",
+          "HLASM 1.6",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "HLASM 1.6": 1,
+          "Other": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Programming Languages and Versions",
+        "question_number": "4",
+        "question": "Is REXX used for automation or other tasks?",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Programming Languages and Versions",
+        "question_number": "5",
+        "question": "Version of NATURAL in use?",
+        "options": [
+          "Not applicable",
+          "9.x",
+          "8.x",
+          "7.x",
+          "6.x",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "9.x": 1,
+          "8.x": 0.75,
+          "7.x": 0.5,
+          "6.x": 0.25,
+          "Other": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Middleware tools",
+        "question_number": "6",
+        "question": "Version of MQ in use?",
+        "options": [
+          "Not applicable",
+          "9.x",
+          "8.x",
+          "7.x",
+          "6.x",
+          "5.x",
+          "3.x",
+          "2.x",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "9.x": 1,
+          "8.x": 0.75,
+          "7.x": 0.5,
+          "6.x": 0.5,
+          "5.x": 0.25,
+          "3.x": 0.25,
+          "2.x": 0.25,
+          "Other": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Middleware tools",
+        "question_number": "7",
+        "question": "Version on WAS in use?",
+        "options": [
+          "Not applicable",
+          "9.x",
+          "8.x",
+          "7.x",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "9.x": 1,
+          "8.x": 0.75,
+          "7.x": 0.5,
+          "Other": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Middleware tools",
+        "question_number": "8",
+        "question": "Version of IBM zOS connect in use?",
+        "options": [
+          "Not applicable",
+          "3.x",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "3.x": 1,
+          "Other": 0.5
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Middleware tools",
+        "question_number": "9",
+        "question": "Version of GT software ( Adaptigent) in use?",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Development tools used - please provide additional details if tool is effective or not and any in ‘other comment’ column",
+        "question_number": "10",
+        "question": "Which project management tool is used for tracking, monitoring of project tasks?",
+        "options": [
+          "Not applicable",
+          "excel",
+          "Ms project",
+          "Jira",
+          "RTC",
+          "Trello",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "excel": 0,
+          "Ms project": 1,
+          "Jira": 1,
+          "RTC": 0.75,
+          "Trello": 0.75,
+          "Other": 0.5
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Development tools used - please provide additional details if tool is effective or not and any in ‘other comment’ column",
+        "question_number": "11",
+        "question": "Which incident management tool is used to track defects till closure",
+        "options": [
+          "Not applicable",
+          "TFS",
+          "excel",
+          "remedy",
+          "jira",
+          "RTC",
+          "service Now",
+          "Helix",
+          "service desk",
+          "Tivoli CCMDB",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "TFS": 1,
+          "excel": 0,
+          "remedy": 0.75,
+          "jira": 1,
+          "RTC": 0.75,
+          "service Now": 1,
+          "Helix": 0.5,
+          "service desk": 1,
+          "Tivoli CCMDB": 0.5,
+          "Other": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Development tools used - please provide additional details if tool is effective or not and any in ‘other comment’ column",
+        "question_number": "12",
+        "question": "Which Discovery and Impact Analysis tool used for application",
+        "options": [
+          "Not applicable",
+          "Microfocus EA",
+          "ADDI",
+          "eXplain from PKS",
+          "CAST",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Microfocus EA": 2,
+          "ADDI": 2,
+          "eXplain from PKS": 1,
+          "CAST": 0.75,
+          "Other": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Development tools used - please provide additional details if tool is effective or not and any in ‘other comment’ column",
+        "question_number": "13",
+        "question": "Which source code management - SCM tool used for Mainframe",
+        "options": [
+          "Not applicable",
+          "In-house tool",
+          "Changeman",
+          "Endevor",
+          "Librarian",
+          "SCLM",
+          "RTC",
+          "GIT",
+          "ISPW",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "In-house tool": 0.25,
+          "Changeman": 0.75,
+          "Endevor": 0.75,
+          "Librarian": 0.5,
+          "SCLM": 0.25,
+          "RTC": 0.5,
+          "GIT": 1,
+          "ISPW": 0.75,
+          "Other": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Development tools used - please provide additional details if tool is effective or not and any in ‘other comment’ column",
+        "question_number": "14",
+        "question": "Which development tool used to develop, build, unit test mainframe code?",
+        "options": [
+          "Not applicable",
+          "ISPF",
+          "IBM IDz",
+          "MicroFocus ED",
+          "VS code",
+          "CA Chez",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "ISPF": 0,
+          "IBM IDz": 2,
+          "MicroFocus ED": 2,
+          "VS code": 1,
+          "CA Chez": 0.75,
+          "Other": 0.5
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Development tools used - please provide additional details if tool is effective or not and any in ‘other comment’ column",
+        "question_number": "15",
+        "question": "Which other development tools are in use?",
+        "options": [],
+        "scoring": {},
+        "default_weightage": "High"
+      },
+      {
+        "category": "Development tools used - please provide additional details if tool is effective or not and any in ‘other comment’ column",
+        "question_number": "15.1",
+        "question": "File Manager",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Development tools used - please provide additional details if tool is effective or not and any in ‘other comment’ column",
+        "question_number": "15.2",
+        "question": "File Aid",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Development tools used - please provide additional details if tool is effective or not and any in ‘other comment’ column",
+        "question_number": "15.3",
+        "question": "QMF",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Development tools used - please provide additional details if tool is effective or not and any in ‘other comment’ column",
+        "question_number": "15.4",
+        "question": "Easytrieve",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Development tools used - please provide additional details if tool is effective or not and any in ‘other comment’ column",
+        "question_number": "15.5",
+        "question": "Intertest",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Development tools used - please provide additional details if tool is effective or not and any in ‘other comment’ column",
+        "question_number": "15.6",
+        "question": "Xpeditor",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Development tools used - please provide additional details if tool is effective or not and any in ‘other comment’ column",
+        "question_number": "15.7",
+        "question": "Omegamon",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Development tools used - please provide additional details if tool is effective or not and any in ‘other comment’ column",
+        "question_number": "15.8",
+        "question": "DB2 Catalogue Manager",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Development tools used - please provide additional details if tool is effective or not and any in ‘other comment’ column",
+        "question_number": "15.9",
+        "question": "Zowe",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Development tools used - please provide additional details if tool is effective or not and any in ‘other comment’ column",
+        "question_number": "15.1",
+        "question": "Others - Please add details in column E",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Development tools used - please provide additional details if tool is effective or not and any in ‘other comment’ column",
+        "question_number": "16",
+        "question": "Which tool is used to test mainframe batch applications?",
+        "options": [
+          "Not applicable",
+          "Manual",
+          "RFT",
+          "UFT",
+          "MFtest",
+          "zunit",
+          "Xa tester",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Manual": 0,
+          "RFT": 1,
+          "UFT": 1,
+          "MFtest": 0.75,
+          "zunit": 0.5,
+          "Xa tester": 0.5,
+          "Other": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Development tools used - please provide additional details if tool is effective or not and any in ‘other comment’ column",
+        "question_number": "17",
+        "question": "Which scheduling tool is used for batch jobs?",
+        "options": [
+          "Not applicable",
+          "TWS",
+          "Control-M",
+          "CA 7",
+          "OPC",
+          "Autosys",
+          "Manual",
+          "Zeke",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "TWS": 1,
+          "Control-M": 1,
+          "CA 7": 1,
+          "OPC": 0.75,
+          "Autosys": 0.5,
+          "Manual": 0,
+          "Zeke": 0.25,
+          "Other": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Development tools used - please provide additional details if tool is effective or not and any in ‘other comment’ column",
+        "question_number": "18",
+        "question": "Which tool is used to test mainframe online applications?",
+        "options": [
+          "Not applicable",
+          "Manual",
+          "RFT",
+          "UFT",
+          "Selenium",
+          "Jmeter",
+          "zUnit",
+          "XA tester",
+          "REXX",
+          "Altran",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Manual": 0,
+          "RFT": 1,
+          "UFT": 1,
+          "Selenium": 0.75,
+          "Jmeter": 0.5,
+          "zUnit": 0.75,
+          "XA tester": 0.5,
+          "REXX": 0.5,
+          "Altran": 0.5,
+          "Other": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Development tools used - please provide additional details if tool is effective or not and any in ‘other comment’ column",
+        "question_number": "19",
+        "question": "Which test service virtualization tool is used?",
+        "options": [
+          "Not applicable",
+          "IBM rational test virtualization server",
+          "CA service  virtualization -Lisa",
+          "Parasoft  virtualization",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "IBM rational test virtualization server": 1,
+          "CA service  virtualization -Lisa": 1,
+          "Parasoft  virtualization": 0.5,
+          "Other": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Development tools used - please provide additional details if tool is effective or not and any in ‘other comment’ column",
+        "question_number": "20",
+        "question": "Which tool is used for review of Cobol, PL/1 code?",
+        "options": [
+          "Not applicable",
+          "IDz",
+          "Sonarqube",
+          "Manual",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "IDz": 0.75,
+          "Sonarqube": 2,
+          "Manual": 0,
+          "Other": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Development tools used - please provide additional details if tool is effective or not and any in ‘other comment’ column",
+        "question_number": "21",
+        "question": "Which standalone build tool used for compiling Cobol, PL/1, etc ( Used only for build,compile not for versioning)",
+        "options": [
+          "Not applicable",
+          "IBM DBB",
+          "Endevor",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "IBM DBB": 1,
+          "Endevor": 0.75,
+          "Other": 0.5
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Development tools used - please provide additional details if tool is effective or not and any in ‘other comment’ column",
+        "question_number": "22",
+        "question": "Which tool is used for deploying mainframe applications?",
+        "options": [
+          "Not applicable",
+          "FTP",
+          "Changeman",
+          "IBM Urban Code deploy",
+          "Compuware ISPW",
+          "Manual",
+          "Endevor",
+          "Ansible"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "FTP": 0.25,
+          "Changeman": 0.25,
+          "IBM Urban Code deploy": 1,
+          "Compuware ISPW": 0.75,
+          "Manual": 0,
+          "Endevor": 0.25,
+          "Ansible": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Development tools used - please provide additional details if tool is effective or not and any in ‘other comment’ column",
+        "question_number": "23",
+        "question": "Which tool is used to test web services?",
+        "options": [
+          "Not applicable",
+          "Soap UI",
+          "Postman",
+          "Other",
+          "Manual"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Soap UI": 1,
+          "Postman": 0.75,
+          "Other": 0.25,
+          "Manual": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Development tools used - please provide additional details if tool is effective or not and any in ‘other comment’ column",
+        "question_number": "24",
+        "question": "Which tool is used for Operations, Service monitoring?",
+        "options": [
+          "Not applicable",
+          "IBM application Performance analysis",
+          "BMC Compuware Hiperstation",
+          "BMC Compuware Strobe",
+          "CA Mainframe application tuner",
+          "Other",
+          "Manual"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "IBM application Performance analysis": 1,
+          "BMC Compuware Hiperstation": 1,
+          "BMC Compuware Strobe": 1,
+          "CA Mainframe application tuner": 1,
+          "Other": 0.25,
+          "Manual": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Development tools used - please provide additional details if tool is effective or not and any in ‘other comment’ column",
+        "question_number": "25",
+        "question": "Which tool is used for test data management?",
+        "options": [
+          "Not applicable",
+          "Optim",
+          "Delphix",
+          "Other",
+          "Manual"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Optim": 1,
+          "Delphix": 1,
+          "Other": 0.25,
+          "Manual": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Development tools used - please provide additional details if tool is effective or not and any in ‘other comment’ column",
+        "question_number": "26",
+        "question": "Any other tools or utility in use for mainframe? If yes, please add details in column",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Others",
+        "question_number": "27",
+        "question": "Is there a framework or tool being used to do a data slice from production and scrub sensitive data to be used for integration or lower environments for testing?",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Others",
+        "question_number": "28",
+        "question": "Are there any plans to procure any mainframe related tools in the next 6 months? If so, please add details in the column",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Others",
+        "question_number": "29",
+        "question": "Are there any customized tools? (For example, SCM, Scheduling) If yes, please add details in column E.",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      }
+    ]
+  },
+  "applications": {
+    "tab_id": "applications",
+    "tab_name": "Mainframe Applications",
+    "questions": [
+      {
+        "category": "Application 1 Details",
+        "question_number": "1",
+        "question": "Provide business criticality of the application",
+        "options": [
+          "Not applicable",
+          "High",
+          "Medium",
+          "Low"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "High": 1,
+          "Medium": 0.5,
+          "Low": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 1 Details",
+        "question_number": "2",
+        "question": "Number of lines of code(LOC) of the application",
+        "options": [
+          "Not applicable",
+          "< 1000",
+          "1000 – 2000",
+          "2000 – 3000",
+          "3000 – 4000",
+          ">4000"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "< 1000": 0.25,
+          "1000 – 2000": 0.25,
+          "2000 – 3000": 0.5,
+          "3000 – 4000": 0.75,
+          ">4000": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 1 Details",
+        "question_number": "3",
+        "question": "Is continuous integration (Devops) in use for mainframe development ?",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 1 Details",
+        "question_number": "4",
+        "question": "Type of application: batch only, online only, or both?",
+        "options": [
+          "Not applicable",
+          "Online",
+          "Batch",
+          "Online & Batch"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Online": 0.5,
+          "Batch": 0.5,
+          "Online & Batch": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 1 Details",
+        "question_number": "5",
+        "question": "What percentage of applications are batch?",
+        "options": [
+          "Not applicable",
+          "<25%",
+          "25% – 50%",
+          "50% – 75%",
+          ">75%"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "<25%": 0.25,
+          "25% – 50%": 0.5,
+          "50% – 75%": 0.75,
+          ">75%": 0.75
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 1 Details",
+        "question_number": "6",
+        "question": "How old are the mainframe applications? Consider the oldest code in terms of years.",
+        "options": [
+          "Not applicable",
+          "<10",
+          "10 – 20",
+          "20 – 30",
+          "30 – 40",
+          ">40"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "<10": 1,
+          "10 – 20": 0.75,
+          "20 – 30": 0.5,
+          "30 – 40": 0.25,
+          ">40": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 1 Details",
+        "question_number": "7",
+        "question": "Mainframe application is built using which programming languages?",
+        "options": [
+          "Not applicable",
+          "Cobol",
+          "Cobol & PL 1",
+          "Cobol, Assembler & PL 1",
+          "Cobol & Assembler",
+          "PL1",
+          "Cobol Ezytrieve",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Cobol": 1,
+          "Cobol & PL 1": 0.75,
+          "Cobol, Assembler & PL 1": 0.5,
+          "Cobol & Assembler": 0.5,
+          "PL1": 0.25,
+          "Cobol Ezytrieve": 0.25,
+          "Other": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 1 Details",
+        "question_number": "8",
+        "question": "What kind of middleware is used to connect an mainframe application to the outside world?",
+        "options": [
+          "Not applicable",
+          "MQ",
+          "zOS Connect",
+          "GT Software",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "MQ": 0.5,
+          "zOS Connect": 2,
+          "GT Software": 1,
+          "Other": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 1 Details",
+        "question_number": "9",
+        "question": "Type of file system used?",
+        "options": [
+          "Not applicable",
+          "VSAM",
+          "QSAM"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "VSAM": 1,
+          "QSAM": 0.5
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 1 Details",
+        "question_number": "10",
+        "question": "Type of database used ?",
+        "options": [
+          "Not applicable",
+          "DB2",
+          "IMSDB",
+          "DB2 & IMSDB",
+          "Datacom",
+          "IDMS",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "DB2": 1,
+          "IMSDB": 0.5,
+          "DB2 & IMSDB": 0.75,
+          "Datacom": 0.25,
+          "IDMS": -1,
+          "Other": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 1 Details",
+        "question_number": "11",
+        "question": "What UI technology is used for mainframe applications (CICS, IMS DC, etc) ?",
+        "options": [
+          "Not applicable",
+          "CICS",
+          "IMSDC",
+          "CICS & IMSDC",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "CICS": 1,
+          "IMSDC": 0.5,
+          "CICS & IMSDC": 0.75,
+          "Other": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 1 Details",
+        "question_number": "12",
+        "question": "Is source code available for all applications?",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 1 Details",
+        "question_number": "13",
+        "question": "Any custom vendor specific software in use by application? Example Postal",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 1 Details",
+        "question_number": "14",
+        "question": "What is the duration of overnight batch processing ( In hours)?",
+        "options": [
+          "Not applicable",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          ">12"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "5": 0.25,
+          "6": 0.25,
+          "7": 0.5,
+          "8": 0.5,
+          "9": 0.75,
+          "10": 0.75,
+          "11": 1,
+          "12": 1,
+          ">12": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 1 Details",
+        "question_number": "15",
+        "question": "Any application modernization activity in progress for applications as of today?",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 1 Details",
+        "question_number": "16",
+        "question": "If application modernization is in progress, which ‘R’ is used for modernisation",
+        "options": [
+          "Not applicable",
+          "Retain",
+          "Replatform",
+          "Refactor",
+          "Replace",
+          "Rewrite",
+          "Retire"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Retain": 0.25,
+          "Replatform": 1,
+          "Refactor": 0.75,
+          "Replace": 0.5,
+          "Rewrite": 0.5,
+          "Retire": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 1 Details",
+        "question_number": "17",
+        "question": "What is the average complexity of application code?",
+        "options": [
+          "Not applicable",
+          "High",
+          "Medium",
+          "Low"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "High": 0.25,
+          "Medium": 0.5,
+          "Low": 0.75
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 1 Details",
+        "question_number": "18",
+        "question": "What is the transaction volume for online applications?",
+        "options": [
+          "Not applicable",
+          "< 1M",
+          "1M – 5M",
+          "5M – 10M",
+          "10M – 25M",
+          "25M - 50M",
+          ">50M"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "< 1M": 0,
+          "1M – 5M": 0.25,
+          "5M – 10M": 0.5,
+          "10M – 25M": 0.75,
+          "25M - 50M": 1,
+          ">50M": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 1 Details",
+        "question_number": "19",
+        "question": "What is the data volume for batch applications (number of records processed)?",
+        "options": [
+          "Not applicable",
+          "< 1M",
+          "1M – 5M",
+          "5M – 10M",
+          "10M – 25M",
+          "25M - 50M",
+          ">50M"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "< 1M": 0,
+          "1M – 5M": 0.25,
+          "5M – 10M": 0.5,
+          "10M – 25M": 0.75,
+          "25M - 50M": 1,
+          ">50M": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 2 Details",
+        "question_number": "1",
+        "question": "Provide business criticality of the application",
+        "options": [
+          "Not applicable",
+          "High",
+          "Medium",
+          "Low"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "High": 1,
+          "Medium": 0.5,
+          "Low": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 2 Details",
+        "question_number": "2",
+        "question": "Number of lines of code(LOC) of the application",
+        "options": [
+          "Not applicable",
+          "< 1000",
+          "1000 – 2000",
+          "2000 – 3000",
+          "3000 – 4000",
+          ">4000"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "< 1000": 0.25,
+          "1000 – 2000": 0.25,
+          "2000 – 3000": 0.5,
+          "3000 – 4000": 0.75,
+          ">4000": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 2 Details",
+        "question_number": "3",
+        "question": "Is continuous integration (Devops) in use for mainframe development ?",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 2 Details",
+        "question_number": "4",
+        "question": "Type of application: batch only, online only, or both?",
+        "options": [
+          "Not applicable",
+          "Online",
+          "Batch",
+          "Online & Batch"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Online": 0.5,
+          "Batch": 0.5,
+          "Online & Batch": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 2 Details",
+        "question_number": "5",
+        "question": "What percentage of applications are batch?",
+        "options": [
+          "Not applicable",
+          "<25%",
+          "25% – 50%",
+          "50% – 75%",
+          ">75%"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "<25%": 0.25,
+          "25% – 50%": 0.5,
+          "50% – 75%": 0.75,
+          ">75%": 0.75
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 2 Details",
+        "question_number": "6",
+        "question": "How old are the mainframe applications? Consider the oldest code in terms of years.",
+        "options": [
+          "Not applicable",
+          "<10",
+          "10 – 20",
+          "20 – 30",
+          "30 – 40",
+          ">40"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "<10": 1,
+          "10 – 20": 0.75,
+          "20 – 30": 0.5,
+          "30 – 40": 0.25,
+          ">40": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 2 Details",
+        "question_number": "7",
+        "question": "Mainframe application is built using which programming languages?",
+        "options": [
+          "Not applicable",
+          "Cobol",
+          "Cobol & PL 1",
+          "Cobol, Assembler & PL 1",
+          "Cobol & Assembler",
+          "PL1",
+          "Cobol Ezytrieve",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Cobol": 1,
+          "Cobol & PL 1": 0.75,
+          "Cobol, Assembler & PL 1": 0.5,
+          "Cobol & Assembler": 0.5,
+          "PL1": 0.25,
+          "Cobol Ezytrieve": 0.25,
+          "Other": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 2 Details",
+        "question_number": "8",
+        "question": "What kind of middleware is used to connect an mainframe application to the outside world?",
+        "options": [
+          "Not applicable",
+          "MQ",
+          "zOS Connect",
+          "GT Software",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "MQ": 0.5,
+          "zOS Connect": 2,
+          "GT Software": 1,
+          "Other": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 2 Details",
+        "question_number": "9",
+        "question": "Type of file system used?",
+        "options": [
+          "Not applicable",
+          "VSAM",
+          "QSAM"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "VSAM": 1,
+          "QSAM": 0.5
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 2 Details",
+        "question_number": "10",
+        "question": "Type of database used ?",
+        "options": [
+          "Not applicable",
+          "DB2",
+          "IMSDB",
+          "DB2 & IMSDB",
+          "Datacom",
+          "IDMS",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "DB2": 1,
+          "IMSDB": 0.5,
+          "DB2 & IMSDB": 0.75,
+          "Datacom": 0.25,
+          "IDMS": -1,
+          "Other": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 2 Details",
+        "question_number": "11",
+        "question": "What UI technology is used for mainframe applications (CICS, IMS DC, etc) ?",
+        "options": [
+          "Not applicable",
+          "CICS",
+          "IMSDC",
+          "CICS & IMSDC",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "CICS": 1,
+          "IMSDC": 0.5,
+          "CICS & IMSDC": 0.75,
+          "Other": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 2 Details",
+        "question_number": "12",
+        "question": "Is source code available for all applications?",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 2 Details",
+        "question_number": "13",
+        "question": "Any custom vendor specific software in use by application? Example Postal",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 2 Details",
+        "question_number": "14",
+        "question": "What is the duration of overnight batch processing ( In hours)?",
+        "options": [
+          "Not applicable",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          ">12"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "5": 0.25,
+          "6": 0.25,
+          "7": 0.5,
+          "8": 0.5,
+          "9": 0.75,
+          "10": 0.75,
+          "11": 1,
+          "12": 1,
+          ">12": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 2 Details",
+        "question_number": "15",
+        "question": "Any application modernization activity in progress for applications as of today?",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 2 Details",
+        "question_number": "16",
+        "question": "If application modernization is in progress, which ‘R’ is used for modernisation",
+        "options": [
+          "Not applicable",
+          "Retain",
+          "Replatform",
+          "Refactor",
+          "Replace",
+          "Rewrite",
+          "Retire"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Retain": 0.25,
+          "Replatform": 1,
+          "Refactor": 0.75,
+          "Replace": 0.5,
+          "Rewrite": 0.5,
+          "Retire": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 2 Details",
+        "question_number": "17",
+        "question": "What is the average complexity of application code?",
+        "options": [
+          "Not applicable",
+          "High",
+          "Medium",
+          "Low"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "High": 0.25,
+          "Medium": 0.5,
+          "Low": 0.75
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 2 Details",
+        "question_number": "18",
+        "question": "What is the transaction volume for online applications?",
+        "options": [
+          "Not applicable",
+          "< 1M",
+          "1M – 5M",
+          "5M – 10M",
+          "10M – 25M",
+          "25M - 50M",
+          ">50M"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "< 1M": 0,
+          "1M – 5M": 0.25,
+          "5M – 10M": 0.5,
+          "10M – 25M": 0.75,
+          "25M - 50M": 1,
+          ">50M": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 2 Details",
+        "question_number": "19",
+        "question": "What is the data volume for batch applications (number of records processed)?",
+        "options": [
+          "Not applicable",
+          "< 1M",
+          "1M – 5M",
+          "5M – 10M",
+          "10M – 25M",
+          "25M - 50M",
+          ">50M"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "< 1M": 0,
+          "1M – 5M": 0.25,
+          "5M – 10M": 0.5,
+          "10M – 25M": 0.75,
+          "25M - 50M": 1,
+          ">50M": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 3 Details",
+        "question_number": "1",
+        "question": "Provide business criticality of the application",
+        "options": [
+          "Not applicable",
+          "High",
+          "Medium",
+          "Low"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "High": 1,
+          "Medium": 0.5,
+          "Low": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 3 Details",
+        "question_number": "2",
+        "question": "Number of lines of code(LOC) of the application",
+        "options": [
+          "Not applicable",
+          "< 1000",
+          "1000 – 2000",
+          "2000 – 3000",
+          "3000 – 4000",
+          ">4000"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "< 1000": 0.25,
+          "1000 – 2000": 0.25,
+          "2000 – 3000": 0.5,
+          "3000 – 4000": 0.75,
+          ">4000": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 3 Details",
+        "question_number": "3",
+        "question": "Is continuous integration (Devops) in use for mainframe development ?",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 3 Details",
+        "question_number": "4",
+        "question": "Type of application: batch only, online only, or both?",
+        "options": [
+          "Not applicable",
+          "Online",
+          "Batch",
+          "Online & Batch"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Online": 0.5,
+          "Batch": 0.5,
+          "Online & Batch": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 3 Details",
+        "question_number": "5",
+        "question": "What percentage of applications are batch?",
+        "options": [
+          "Not applicable",
+          "<25%",
+          "25% – 50%",
+          "50% – 75%",
+          ">75%"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "<25%": 0.25,
+          "25% – 50%": 0.5,
+          "50% – 75%": 0.75,
+          ">75%": 0.75
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 3 Details",
+        "question_number": "6",
+        "question": "How old are the mainframe applications? Consider the oldest code in terms of years.",
+        "options": [
+          "Not applicable",
+          "<10",
+          "10 – 20",
+          "20 – 30",
+          "30 – 40",
+          ">40"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "<10": 1,
+          "10 – 20": 0.75,
+          "20 – 30": 0.5,
+          "30 – 40": 0.25,
+          ">40": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 3 Details",
+        "question_number": "7",
+        "question": "Mainframe application is built using which programming languages?",
+        "options": [
+          "Not applicable",
+          "Cobol",
+          "Cobol & PL 1",
+          "Cobol, Assembler & PL 1",
+          "Cobol & Assembler",
+          "PL1",
+          "Cobol Ezytrieve",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Cobol": 1,
+          "Cobol & PL 1": 0.75,
+          "Cobol, Assembler & PL 1": 0.5,
+          "Cobol & Assembler": 0.5,
+          "PL1": 0.25,
+          "Cobol Ezytrieve": 0.25,
+          "Other": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 3 Details",
+        "question_number": "8",
+        "question": "What kind of middleware is used to connect an mainframe application to the outside world?",
+        "options": [
+          "Not applicable",
+          "MQ",
+          "zOS Connect",
+          "GT Software",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "MQ": 0.5,
+          "zOS Connect": 2,
+          "GT Software": 1,
+          "Other": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 3 Details",
+        "question_number": "9",
+        "question": "Type of file system used?",
+        "options": [
+          "Not applicable",
+          "VSAM",
+          "QSAM"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "VSAM": 1,
+          "QSAM": 0.5
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 3 Details",
+        "question_number": "10",
+        "question": "Type of database used ?",
+        "options": [
+          "Not applicable",
+          "DB2",
+          "IMSDB",
+          "DB2 & IMSDB",
+          "Datacom",
+          "IDMS",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "DB2": 1,
+          "IMSDB": 0.5,
+          "DB2 & IMSDB": 0.75,
+          "Datacom": 0.25,
+          "IDMS": -1,
+          "Other": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 3 Details",
+        "question_number": "11",
+        "question": "What UI technology is used for mainframe applications (CICS, IMS DC, etc) ?",
+        "options": [
+          "Not applicable",
+          "CICS",
+          "IMSDC",
+          "CICS & IMSDC",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "CICS": 1,
+          "IMSDC": 0.5,
+          "CICS & IMSDC": 0.75,
+          "Other": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 3 Details",
+        "question_number": "12",
+        "question": "Is source code available for all applications?",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 3 Details",
+        "question_number": "13",
+        "question": "Any custom vendor specific software in use by application? Example Postal",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 3 Details",
+        "question_number": "14",
+        "question": "What is the duration of overnight batch processing ( In hours)?",
+        "options": [
+          "Not applicable",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          ">12"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "5": 0.25,
+          "6": 0.25,
+          "7": 0.5,
+          "8": 0.5,
+          "9": 0.75,
+          "10": 0.75,
+          "11": 1,
+          "12": 1,
+          ">12": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 3 Details",
+        "question_number": "15",
+        "question": "Any application modernization activity in progress for applications as of today?",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 3 Details",
+        "question_number": "16",
+        "question": "If application modernization is in progress, which ‘R’ is used for modernisation",
+        "options": [
+          "Not applicable",
+          "Retain",
+          "Replatform",
+          "Refactor",
+          "Replace",
+          "Rewrite",
+          "Retire"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Retain": 0.25,
+          "Replatform": 1,
+          "Refactor": 0.75,
+          "Replace": 0.5,
+          "Rewrite": 0.5,
+          "Retire": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 3 Details",
+        "question_number": "17",
+        "question": "What is the average complexity of application code?",
+        "options": [
+          "Not applicable",
+          "High",
+          "Medium",
+          "Low"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "High": 0.25,
+          "Medium": 0.5,
+          "Low": 0.75
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 3 Details",
+        "question_number": "18",
+        "question": "What is the transaction volume for online applications?",
+        "options": [
+          "Not applicable",
+          "< 1M",
+          "1M – 5M",
+          "5M – 10M",
+          "10M – 25M",
+          "25M - 50M",
+          ">50M"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "< 1M": 0,
+          "1M – 5M": 0.25,
+          "5M – 10M": 0.5,
+          "10M – 25M": 0.75,
+          "25M - 50M": 1,
+          ">50M": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 3 Details",
+        "question_number": "19",
+        "question": "What is the data volume for batch applications (number of records processed)?",
+        "options": [
+          "Not applicable",
+          "< 1M",
+          "1M – 5M",
+          "5M – 10M",
+          "10M – 25M",
+          "25M - 50M",
+          ">50M"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "< 1M": 0,
+          "1M – 5M": 0.25,
+          "5M – 10M": 0.5,
+          "10M – 25M": 0.75,
+          "25M - 50M": 1,
+          ">50M": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 4 Details",
+        "question_number": "1",
+        "question": "Provide business criticality of the application",
+        "options": [
+          "Not applicable",
+          "High",
+          "Medium",
+          "Low"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "High": 1,
+          "Medium": 0.5,
+          "Low": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 4 Details",
+        "question_number": "2",
+        "question": "Number of lines of code(LOC) of the application",
+        "options": [
+          "Not applicable",
+          "< 1000",
+          "1000 – 2000",
+          "2000 – 3000",
+          "3000 – 4000",
+          ">4000"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "< 1000": 0.25,
+          "1000 – 2000": 0.25,
+          "2000 – 3000": 0.5,
+          "3000 – 4000": 0.75,
+          ">4000": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 4 Details",
+        "question_number": "3",
+        "question": "Is continuous integration (Devops) in use for mainframe development ?",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 4 Details",
+        "question_number": "4",
+        "question": "Type of application: batch only, online only, or both?",
+        "options": [
+          "Not applicable",
+          "Online",
+          "Batch",
+          "Online & Batch"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Online": 0.5,
+          "Batch": 0.5,
+          "Online & Batch": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 4 Details",
+        "question_number": "5",
+        "question": "What percentage of applications are batch?",
+        "options": [
+          "Not applicable",
+          "<25%",
+          "25% – 50%",
+          "50% – 75%",
+          ">75%"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "<25%": 0.25,
+          "25% – 50%": 0.5,
+          "50% – 75%": 0.75,
+          ">75%": 0.75
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 4 Details",
+        "question_number": "6",
+        "question": "How old are the mainframe applications? Consider the oldest code in terms of years.",
+        "options": [
+          "Not applicable",
+          "<10",
+          "10 – 20",
+          "20 – 30",
+          "30 – 40",
+          ">40"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "<10": 1,
+          "10 – 20": 0.75,
+          "20 – 30": 0.5,
+          "30 – 40": 0.25,
+          ">40": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 4 Details",
+        "question_number": "7",
+        "question": "Mainframe application is built using which programming languages?",
+        "options": [
+          "Not applicable",
+          "Cobol",
+          "Cobol & PL 1",
+          "Cobol, Assembler & PL 1",
+          "Cobol & Assembler",
+          "PL1",
+          "Cobol Ezytrieve",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Cobol": 1,
+          "Cobol & PL 1": 0.75,
+          "Cobol, Assembler & PL 1": 0.5,
+          "Cobol & Assembler": 0.5,
+          "PL1": 0.25,
+          "Cobol Ezytrieve": 0.25,
+          "Other": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 4 Details",
+        "question_number": "8",
+        "question": "What kind of middleware is used to connect an mainframe application to the outside world?",
+        "options": [
+          "Not applicable",
+          "MQ",
+          "zOS Connect",
+          "GT Software",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "MQ": 0.5,
+          "zOS Connect": 2,
+          "GT Software": 1,
+          "Other": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 4 Details",
+        "question_number": "9",
+        "question": "Type of file system used?",
+        "options": [
+          "Not applicable",
+          "VSAM",
+          "QSAM"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "VSAM": 1,
+          "QSAM": 0.5
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 4 Details",
+        "question_number": "10",
+        "question": "Type of database used ?",
+        "options": [
+          "Not applicable",
+          "DB2",
+          "IMSDB",
+          "DB2 & IMSDB",
+          "Datacom",
+          "IDMS",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "DB2": 1,
+          "IMSDB": 0.5,
+          "DB2 & IMSDB": 0.75,
+          "Datacom": 0.25,
+          "IDMS": -1,
+          "Other": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 4 Details",
+        "question_number": "11",
+        "question": "What UI technology is used for mainframe applications (CICS, IMS DC, etc) ?",
+        "options": [
+          "Not applicable",
+          "CICS",
+          "IMSDC",
+          "CICS & IMSDC",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "CICS": 1,
+          "IMSDC": 0.5,
+          "CICS & IMSDC": 0.75,
+          "Other": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 4 Details",
+        "question_number": "12",
+        "question": "Is source code available for all applications?",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 4 Details",
+        "question_number": "13",
+        "question": "Any custom vendor specific software in use by application? Example Postal",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 4 Details",
+        "question_number": "14",
+        "question": "What is the duration of overnight batch processing ( In hours)?",
+        "options": [
+          "Not applicable",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          ">12"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "5": 0.25,
+          "6": 0.25,
+          "7": 0.5,
+          "8": 0.5,
+          "9": 0.75,
+          "10": 0.75,
+          "11": 1,
+          "12": 1,
+          ">12": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 4 Details",
+        "question_number": "15",
+        "question": "Any application modernization activity in progress for applications as of today?",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 4 Details",
+        "question_number": "16",
+        "question": "If application modernization is in progress, which ‘R’ is used for modernisation",
+        "options": [
+          "Not applicable",
+          "Retain",
+          "Replatform",
+          "Refactor",
+          "Replace",
+          "Rewrite",
+          "Retire"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Retain": 0.25,
+          "Replatform": 1,
+          "Refactor": 0.75,
+          "Replace": 0.5,
+          "Rewrite": 0.5,
+          "Retire": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 4 Details",
+        "question_number": "17",
+        "question": "What is the average complexity of application code?",
+        "options": [
+          "Not applicable",
+          "High",
+          "Medium",
+          "Low"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "High": 0.25,
+          "Medium": 0.5,
+          "Low": 0.75
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 4 Details",
+        "question_number": "18",
+        "question": "What is the transaction volume for online applications?",
+        "options": [
+          "Not applicable",
+          "< 1M",
+          "1M – 5M",
+          "5M – 10M",
+          "10M – 25M",
+          "25M - 50M",
+          ">50M"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "< 1M": 0,
+          "1M – 5M": 0.25,
+          "5M – 10M": 0.5,
+          "10M – 25M": 0.75,
+          "25M - 50M": 1,
+          ">50M": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 4 Details",
+        "question_number": "19",
+        "question": "What is the data volume for batch applications (number of records processed)?",
+        "options": [
+          "Not applicable",
+          "< 1M",
+          "1M – 5M",
+          "5M – 10M",
+          "10M – 25M",
+          "25M - 50M",
+          ">50M"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "< 1M": 0,
+          "1M – 5M": 0.25,
+          "5M – 10M": 0.5,
+          "10M – 25M": 0.75,
+          "25M - 50M": 1,
+          ">50M": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 5 Details",
+        "question_number": "1",
+        "question": "Provide business criticality of the application",
+        "options": [
+          "Not applicable",
+          "High",
+          "Medium",
+          "Low"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "High": 1,
+          "Medium": 0.5,
+          "Low": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 5 Details",
+        "question_number": "2",
+        "question": "Number of lines of code(LOC) of the application",
+        "options": [
+          "Not applicable",
+          "< 1000",
+          "1000 – 2000",
+          "2000 – 3000",
+          "3000 – 4000",
+          ">4000"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "< 1000": 0.25,
+          "1000 – 2000": 0.25,
+          "2000 – 3000": 0.5,
+          "3000 – 4000": 0.75,
+          ">4000": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 5 Details",
+        "question_number": "3",
+        "question": "Is continuous integration (Devops) in use for mainframe development ?",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 5 Details",
+        "question_number": "4",
+        "question": "Type of application: batch only, online only, or both?",
+        "options": [
+          "Not applicable",
+          "Online",
+          "Batch",
+          "Online & Batch"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Online": 0.5,
+          "Batch": 0.5,
+          "Online & Batch": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 5 Details",
+        "question_number": "5",
+        "question": "What percentage of applications are batch?",
+        "options": [
+          "Not applicable",
+          "<25%",
+          "25% – 50%",
+          "50% – 75%",
+          ">75%"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "<25%": 0.25,
+          "25% – 50%": 0.5,
+          "50% – 75%": 0.75,
+          ">75%": 0.75
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 5 Details",
+        "question_number": "6",
+        "question": "How old are the mainframe applications? Consider the oldest code in terms of years.",
+        "options": [
+          "Not applicable",
+          "<10",
+          "10 – 20",
+          "20 – 30",
+          "30 – 40",
+          ">40"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "<10": 1,
+          "10 – 20": 0.75,
+          "20 – 30": 0.5,
+          "30 – 40": 0.25,
+          ">40": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 5 Details",
+        "question_number": "7",
+        "question": "Mainframe application is built using which programming languages?",
+        "options": [
+          "Not applicable",
+          "Cobol",
+          "Cobol & PL 1",
+          "Cobol, Assembler & PL 1",
+          "Cobol & Assembler",
+          "PL1",
+          "Cobol Ezytrieve",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Cobol": 1,
+          "Cobol & PL 1": 0.75,
+          "Cobol, Assembler & PL 1": 0.5,
+          "Cobol & Assembler": 0.5,
+          "PL1": 0.25,
+          "Cobol Ezytrieve": 0.25,
+          "Other": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 5 Details",
+        "question_number": "8",
+        "question": "What kind of middleware is used to connect an mainframe application to the outside world?",
+        "options": [
+          "Not applicable",
+          "MQ",
+          "zOS Connect",
+          "GT Software",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "MQ": 0.5,
+          "zOS Connect": 2,
+          "GT Software": 1,
+          "Other": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 5 Details",
+        "question_number": "9",
+        "question": "Type of file system used?",
+        "options": [
+          "Not applicable",
+          "VSAM",
+          "QSAM"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "VSAM": 1,
+          "QSAM": 0.5
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 5 Details",
+        "question_number": "10",
+        "question": "Type of database used ?",
+        "options": [
+          "Not applicable",
+          "DB2",
+          "IMSDB",
+          "DB2 & IMSDB",
+          "Datacom",
+          "IDMS",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "DB2": 1,
+          "IMSDB": 0.5,
+          "DB2 & IMSDB": 0.75,
+          "Datacom": 0.25,
+          "IDMS": -1,
+          "Other": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 5 Details",
+        "question_number": "11",
+        "question": "What UI technology is used for mainframe applications (CICS, IMS DC, etc) ?",
+        "options": [
+          "Not applicable",
+          "CICS",
+          "IMSDC",
+          "CICS & IMSDC",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "CICS": 1,
+          "IMSDC": 0.5,
+          "CICS & IMSDC": 0.75,
+          "Other": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 5 Details",
+        "question_number": "12",
+        "question": "Is source code available for all applications?",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 5 Details",
+        "question_number": "13",
+        "question": "Any custom vendor specific software in use by application? Example Postal",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 5 Details",
+        "question_number": "14",
+        "question": "What is the duration of overnight batch processing ( In hours)?",
+        "options": [
+          "Not applicable",
+          "5",
+          "6",
+          "7",
+          "8",
+          "9",
+          "10",
+          "11",
+          "12",
+          ">12"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "5": 0.25,
+          "6": 0.25,
+          "7": 0.5,
+          "8": 0.5,
+          "9": 0.75,
+          "10": 0.75,
+          "11": 1,
+          "12": 1,
+          ">12": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 5 Details",
+        "question_number": "15",
+        "question": "Any application modernization activity in progress for applications as of today?",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 5 Details",
+        "question_number": "16",
+        "question": "If application modernization is in progress, which ‘R’ is used for modernisation",
+        "options": [
+          "Not applicable",
+          "Retain",
+          "Replatform",
+          "Refactor",
+          "Replace",
+          "Rewrite",
+          "Retire"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Retain": 0.25,
+          "Replatform": 1,
+          "Refactor": 0.75,
+          "Replace": 0.5,
+          "Rewrite": 0.5,
+          "Retire": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 5 Details",
+        "question_number": "17",
+        "question": "What is the average complexity of application code?",
+        "options": [
+          "Not applicable",
+          "High",
+          "Medium",
+          "Low"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "High": 0.25,
+          "Medium": 0.5,
+          "Low": 0.75
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 5 Details",
+        "question_number": "18",
+        "question": "What is the transaction volume for online applications?",
+        "options": [
+          "Not applicable",
+          "< 1M",
+          "1M – 5M",
+          "5M – 10M",
+          "10M – 25M",
+          "25M - 50M",
+          ">50M"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "< 1M": 0,
+          "1M – 5M": 0.25,
+          "5M – 10M": 0.5,
+          "10M – 25M": 0.75,
+          "25M - 50M": 1,
+          ">50M": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Application 5 Details",
+        "question_number": "19",
+        "question": "What is the data volume for batch applications (number of records processed)?",
+        "options": [
+          "Not applicable",
+          "< 1M",
+          "1M – 5M",
+          "5M – 10M",
+          "10M – 25M",
+          "25M - 50M",
+          ">50M"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "< 1M": 0,
+          "1M – 5M": 0.25,
+          "5M – 10M": 0.5,
+          "10M – 25M": 0.75,
+          "25M - 50M": 1,
+          ">50M": 1
+        },
+        "default_weightage": "High"
+      }
+    ]
+  },
+  "data": {
+    "tab_id": "data",
+    "tab_name": "Mainframe Data",
+    "questions": [
+      {
+        "category": "Database and its Versions",
+        "question_number": "1",
+        "question": "Which version of DB2 z/OS is used?",
+        "options": [
+          "Not applicable",
+          "DB2 12",
+          "DB2 11",
+          "DB2 10",
+          "DB2 9",
+          "DB2 8",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "DB2 12": 2,
+          "DB2 11": 1,
+          "DB2 10": 0.75,
+          "DB2 9": 0.5,
+          "DB2 8": -1,
+          "Other": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Database and its Versions",
+        "question_number": "2",
+        "question": "Which version of DB2 LUW is used?",
+        "options": [
+          "Not applicable",
+          "11.x",
+          "10.x",
+          "9.x",
+          "8.x",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "11.x": 1,
+          "10.x": 0.75,
+          "9.x": 0.5,
+          "8.x": 0.5,
+          "Other": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Database and its Versions",
+        "question_number": "3",
+        "question": "Which version of IMS DB is used?",
+        "options": [
+          "Not applicable",
+          "v15",
+          "v14",
+          "v13",
+          "v12",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "v15": 1,
+          "v14": 0.75,
+          "v13": 0.5,
+          "v12": 0.5,
+          "Other": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Database and its Versions",
+        "question_number": "4",
+        "question": "Which version of IDMS  is used?",
+        "options": [
+          "Not applicable",
+          "18.x",
+          "17.x",
+          "16.x",
+          "15.x",
+          "14.x",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "18.x": 1,
+          "17.x": 0.75,
+          "16.x": 0.75,
+          "15.x": 0.5,
+          "14.x": 0.5,
+          "Other": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Database and its Versions",
+        "question_number": "5",
+        "question": "Do mainframe applications use SUPRA or DATACOM databases?",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Database and its Versions",
+        "question_number": "6",
+        "question": "Which version of ADABAS is used?",
+        "options": [
+          "Not applicable",
+          "8.x",
+          "7.x",
+          "6.x",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "8.x": 1,
+          "7.x": 0.75,
+          "6.x": 0.5,
+          "Other": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Database and its Versions",
+        "question_number": "7",
+        "question": "Any other custom data stores in use? If yes please provide",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 0,
+          "No": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Database and its Versions",
+        "question_number": "8",
+        "question": "Is mainframe data encrypted with pervasive encryption solution?",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Database and its Versions",
+        "question_number": "9",
+        "question": "How many databases in the existing mainframe solution are considered for data modernization?",
+        "options": [
+          "Not applicable",
+          "0",
+          "1 – 20",
+          "20 – 50",
+          "50 – 100",
+          ">100"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "0": 0,
+          "1 – 20": 0.25,
+          "20 – 50": 0.5,
+          "50 – 100": 0.75,
+          ">100": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Database and its Versions",
+        "question_number": "10",
+        "question": "What is the data volume of existing DB2, IDMS and Datacom (rational) databases in production (All LPARS Included in TB)",
+        "options": [
+          "Not applicable",
+          "<100 TB",
+          "100 – 300 TB",
+          "300 – 500 TB",
+          "500– 1000 TB",
+          ">1000 TB"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "<100 TB": 0.2,
+          "100 – 300 TB": 0.4,
+          "300 – 500 TB": 0.6,
+          "500– 1000 TB": 0.8,
+          ">1000 TB": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Database and its Versions",
+        "question_number": "11",
+        "question": "What is the data volume of existing IMS and SUPRA  (non-relational) databases  (All LPARS Included in TB)",
+        "options": [
+          "Not applicable",
+          "<100 TB",
+          "100 – 300 TB",
+          "300 – 500 TB",
+          "500– 1000 TB",
+          ">1000 TB"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "<100 TB": 0.2,
+          "100 – 300 TB": 0.4,
+          "300 – 500 TB": 0.6,
+          "500– 1000 TB": 0.8,
+          ">1000 TB": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Database and its Versions",
+        "question_number": "12",
+        "question": "How many tables, on average, are there in the existing DB2 production database? ( (All LPARS Included)",
+        "options": [
+          "Not applicable",
+          "< 500",
+          "500 – 1000",
+          "1000 – 2000",
+          "2000 – 5000",
+          ">5000"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "< 500": 0.2,
+          "500 – 1000": 0.4,
+          "1000 – 2000": 0.6,
+          "2000 – 5000": 0.8,
+          ">5000": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "File System Software",
+        "question_number": "13",
+        "question": "Is file system QSAM used?",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "File System Software",
+        "question_number": "14",
+        "question": "Is file system VSAM used?",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Data Archival",
+        "question_number": "15",
+        "question": "Where is the data archived today?",
+        "options": [],
+        "scoring": {},
+        "default_weightage": "High"
+      },
+      {
+        "category": "Data Archival",
+        "question_number": "15.1",
+        "question": "Tape storage",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 0.5,
+          "No": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Data Archival",
+        "question_number": "15.2",
+        "question": "Cloud 9",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Data Archival",
+        "question_number": "15.3",
+        "question": "Cloud storage",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Data Archival",
+        "question_number": "15.4",
+        "question": "Other",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Data Archival",
+        "question_number": "16",
+        "question": "How long does the data need to be archived? (in months)",
+        "options": [
+          "Not applicable",
+          "< 1",
+          "1 – 3",
+          "4 – 6",
+          "7 – 12",
+          "13 – 18",
+          "19 – 60",
+          "61 – 120",
+          "> 120"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "< 1": 1,
+          "1 – 3": 0.75,
+          "4 – 6": 0.75,
+          "7 – 12": 0.75,
+          "13 – 18": 0.5,
+          "19 – 60": 0.5,
+          "61 – 120": 0.5,
+          "> 120": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Data Warehouse",
+        "question_number": "17",
+        "question": "Is mainframe data being transferred to a data warehouse / data lake solution outside the mainframe?",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Data Warehouse",
+        "question_number": "18",
+        "question": "Volume of data transferred out of the mainframe as part of analytics? (in TB)",
+        "options": [
+          "Not applicable",
+          "< 5",
+          "5 – 10",
+          "11 – 25",
+          "26– 50",
+          "> 50"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "< 5": 0.5,
+          "5 – 10": 0.75,
+          "11 – 25": 0.6,
+          "26– 50": 0.4,
+          "> 50": 0.2
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Data Warehouse",
+        "question_number": "19",
+        "question": "Which data tools are used for data replication if data is being replicated?",
+        "options": [
+          "Not applicable",
+          "IBM CDC",
+          "Golden gate",
+          "SQ Data",
+          "Syncsort",
+          "FTP",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "IBM CDC": 1,
+          "Golden gate": 1,
+          "SQ Data": 1,
+          "Syncsort": 1,
+          "FTP": 0.25,
+          "Other": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Data Warehouse",
+        "question_number": "20",
+        "question": "What data analytics tools and languages are used on the mainframe for in-place analytics?",
+        "options": [
+          "Not applicable",
+          "IBM Open data Analytics for zOS",
+          "IBM Cloud pak for data",
+          "Rocket data virtualisation",
+          "Python",
+          "Other"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "IBM Open data Analytics for zOS": 1,
+          "IBM Cloud pak for data": 0.75,
+          "Rocket data virtualisation": 0.5,
+          "Python": 0.5,
+          "Other": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Data Warehouse",
+        "question_number": "21",
+        "question": "Any other data tools used on the mainframe? If yes, please add details in the comments.",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No",
+          "Q22",
+          "Not applicable",
+          "Not Known",
+          "1",
+          "2",
+          "3",
+          "4"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0,
+          "Q22": null,
+          "Not Known": "NA",
+          "1": 0.5,
+          "2": 0.5,
+          "3": 0.75,
+          "4": 0.75
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Misc",
+        "question_number": "22",
+        "question": "Number of Vendors providing mainframe tooling support? ( IBM, CA-BROADCOM, Microfocus, Other)",
+        "options": [],
+        "scoring": {},
+        "default_weightage": "High"
+      },
+      {
+        "category": "Misc",
+        "question_number": "23",
+        "question": "Is data virtualization solutions like IBM DVM or in-memory cache solutions like IBM DIH in use?",
+        "options": [
+          "Not applicable",
+          "Not Known",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Not Known": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Misc",
+        "question_number": "24",
+        "question": "How many major Sev 1 incident related to MF Infra in the last 2 years?",
+        "options": [
+          "Not applicable",
+          "Not Known",
+          "<5",
+          "05 to 10",
+          "10 to 20",
+          ">20"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Not Known": "NA",
+          "<5": 1,
+          "05 to 10": 0.5,
+          "10 to 20": 0.25,
+          ">20": 0
+        },
+        "default_weightage": "High"
+      }
+    ]
+  },
+  "roadmap": {
+    "tab_id": "roadmap",
+    "tab_name": "Enterprise Roadmap",
+    "questions": [
+      {
+        "category": "Enterprise Roadmap",
+        "question_number": "1",
+        "question": "Define how important mainframe applications are to business success.",
+        "options": [
+          "Not applicable",
+          "Critical",
+          "High",
+          "Medium",
+          "Low",
+          "Very Low"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Critical": 1,
+          "High": 0.8,
+          "Medium": 0.6,
+          "Low": 0.4,
+          "Very Low": 0.2
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Enterprise Roadmap",
+        "question_number": "2",
+        "question": "Define the perceived targeted benefit of modernising (in-place or migration) mainframe applications.",
+        "options": [
+          "Reduce Skill Gap",
+          "Cost Benefits",
+          "Faster Time to Market",
+          "Better tooling",
+          "Reduce Technical Debt",
+          "Other"
+        ],
+        "scoring": {
+          "Reduce Skill Gap": 1,
+          "Cost Benefits": 1,
+          "Faster Time to Market": 2,
+          "Better tooling": 1,
+          "Reduce Technical Debt": 1,
+          "Other": 0.5
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Enterprise Roadmap",
+        "question_number": "3",
+        "question": "Define whether modernising/shifting mainframe applications to the cloud is possible in terms of license restrictions",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 0,
+          "No": 1
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Enterprise Roadmap",
+        "question_number": "4",
+        "question": "Define any legal/regulatory restrictions to be considered in moving a mainframe solution to a distributed/cloud environment.",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Enterprise Roadmap",
+        "question_number": "5",
+        "question": "Define the timeline at which mainframe applications will reach or have reached their end of life. If any, please specify more details in the column.",
+        "options": [
+          "Not applicable",
+          "End of Life reached",
+          "Within 3 months",
+          "Within 6 months",
+          "Within a year",
+          "Within 2 years",
+          "Within 5 years"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "End of Life reached": 0,
+          "Within 3 months": 0.25,
+          "Within 6 months": 0.5,
+          "Within a year": 0.5,
+          "Within 2 years": 1,
+          "Within 5 years": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Enterprise Roadmap",
+        "question_number": "6",
+        "question": "Which Cloud service provider (CSP) have you selected for cloud migration? If you have multiple CSPs please specify in the \"other comments\" column.",
+        "options": [
+          "No CSP required",
+          "Azure",
+          "IBM Cloud",
+          "AWS",
+          "GCP",
+          "Alibaba",
+          "Other"
+        ],
+        "scoring": {
+          "No CSP required": 0,
+          "Azure": 1,
+          "IBM Cloud": 1,
+          "AWS": 1,
+          "GCP": 1,
+          "Alibaba": 1,
+          "Other": 0.75
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Enterprise Roadmap",
+        "question_number": "7",
+        "question": "Do you have an API strategy in place for mainframe applications?",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Enterprise Roadmap",
+        "question_number": "8",
+        "question": "Total cost of ownership(TCO) of mainframe servers (per month in dollars)",
+        "options": [
+          "< 1M",
+          "1M – 5M",
+          "5M – 20M",
+          "20M – 50M",
+          "50M - 100M",
+          ">100M"
+        ],
+        "scoring": {
+          "< 1M": 0.5,
+          "1M – 5M": 0.75,
+          "5M – 20M": 0.75,
+          "20M – 50M": 1,
+          "50M - 100M": 1,
+          ">100M": 0.5
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Enterprise Roadmap",
+        "question_number": "9",
+        "question": "Do you already have budget allocations approval for mainframe modernization?",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Enterprise Roadmap",
+        "question_number": "10",
+        "question": "Is data stored on mainframe restricted by the boundary of the country in operation? ( Ex: Cannot move out of country X)",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Enterprise Roadmap",
+        "question_number": "11",
+        "question": "Do you have applications already working in hybrid cloud model?",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Enterprise Roadmap",
+        "question_number": "12",
+        "question": "What is the timeline for modernising mainframe applications?",
+        "options": [
+          "Not applicable",
+          "< 1 year",
+          "1 - 2 years",
+          "2 - 5 years",
+          "> 5 years"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "< 1 year": 0.5,
+          "1 - 2 years": 0.75,
+          "2 - 5 years": 0.75,
+          "> 5 years": 0.25
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Enterprise Roadmap",
+        "question_number": "13",
+        "question": "Any modernization activities (in place or migration) already in progress for mainframe applications?",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Enterprise Roadmap",
+        "question_number": "14",
+        "question": "Any section of existing workforce is enabled to work on Mainframe modernization? ( On any of the R's of modernisation)",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Enterprise Roadmap",
+        "question_number": "15",
+        "question": "Typically in cloud, communication between different components can traverse through public Internet. Can this be a serious concern for organization based on the security architecture followed?",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Enterprise Roadmap",
+        "question_number": "16",
+        "question": "Is it determined which data and application workloads are prepared for the cloud?",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Enterprise Roadmap",
+        "question_number": "17",
+        "question": "The dependencies between your existing workloads have already been identified? This will later help you to plan modernization activities.",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Enterprise Roadmap",
+        "question_number": "18",
+        "question": "Has Orgnization designated a senior executive to oversee your migration to the cloud?",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Enterprise Roadmap",
+        "question_number": "19",
+        "question": "Does organizations security team have strong understanding and experience of operating securely in the cloud/ hybrid environment?",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Enterprise Roadmap",
+        "question_number": "20",
+        "question": "Have you prioritized your workload migration of applications to cloud according to the potential economic and business benefits?",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Enterprise Roadmap",
+        "question_number": "21",
+        "question": "Does your organization have a partnership with mainframe modernization vendors like Raincode, Microfocus,Lz labs, Tmaxsoft, Heirloom",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Enterprise Roadmap",
+        "question_number": "22",
+        "question": "Any preferences or restrictions in onboarding new vendors. Please add more details in column E.",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0
+        },
+        "default_weightage": "High"
+      },
+      {
+        "category": "Enterprise Roadmap",
+        "question_number": "23",
+        "question": "Are there any COTS products available on the market that offer similar functionality or applications running on a mainframe?",
+        "options": [
+          "Not applicable",
+          "Yes",
+          "No",
+          "Not Known"
+        ],
+        "scoring": {
+          "Not applicable": "NA",
+          "Yes": 1,
+          "No": 0,
+          "Not Known": "NA"
+        },
+        "default_weightage": "High"
+      }
+    ]
+  },
+  "project": {
+    "tab_id": "project",
+    "tab_name": "Project & Resourcing",
+    "questions": [
+      {
+        "category": "Project / Client Overview",
+        "question_number": "1",
+        "question": "Client Name"
+      },
+      {
+        "category": "Project / Client Overview",
+        "question_number": "2",
+        "question": "Project Name"
+      },
+      {
+        "category": "Project / Client Overview",
+        "question_number": "3",
+        "question": "Location"
+      },
+      {
+        "category": "Project / Client Overview",
+        "question_number": "4",
+        "question": "Project Point of contact"
+      },
+      {
+        "category": "Project / Client Overview",
+        "question_number": "5",
+        "question": "MD Name"
+      },
+      {
+        "category": "Project / Client Overview",
+        "question_number": "6",
+        "question": "Delivery , Type of project ( Managed,  Staff Aug , SI etc)"
+      },
+      {
+        "category": "Project / Client Overview",
+        "question_number": "7",
+        "question": "Number of Mainframe Applications / Sub-Applications supported"
+      },
+      {
+        "category": "Project / Client Overview",
+        "question_number": "8",
+        "question": "Duration of project (months)"
+      },
+      {
+        "category": "FTE Count",
+        "question_number": "9",
+        "question": "How many FTEs are in the Dev team?"
+      },
+      {
+        "category": "FTE Count",
+        "question_number": "10",
+        "question": "How many FTEs are in the Testing team*? * Team responsible for creating test scripts and test data"
+      },
+      {
+        "category": "FTE Count",
+        "question_number": "11",
+        "question": "How many FTEs are in the Operations team*? * Team responsible for code promotion , deployment and support"
+      },
+      {
+        "category": "FTE Count",
+        "question_number": "12",
+        "question": "How many FTEs are in Mainframe system programming team?"
+      },
+      {
+        "category": "FTE Count",
+        "question_number": "13",
+        "question": "How many FTEs are performing Mainframe Modernization work"
+      },
+      {
+        "category": "FTE Count",
+        "question_number": "14",
+        "question": "The average years of experience of the mainframe development and support team"
+      },
+      {
+        "category": "FTE Count",
+        "question_number": "15",
+        "question": "The average years of experience of the mainframe system programmers"
+      }
+    ]
+  },
+  "maturity_levels": [
+    {
+      "min": 0,
+      "max": 20,
+      "level": "5 - Not Established",
+      "color": "#ef4444"
+    },
+    {
+      "min": 21,
+      "max": 40,
+      "level": "4 - Developing",
+      "color": "#f97316"
+    },
+    {
+      "min": 41,
+      "max": 60,
+      "level": "3 - Established",
+      "color": "#eab308"
+    },
+    {
+      "min": 61,
+      "max": 80,
+      "level": "2 - Advanced",
+      "color": "#22c55e"
+    },
+    {
+      "min": 81,
+      "max": 100,
+      "level": "1 - Innovative",
+      "color": "#3b82f6"
+    }
+  ]
+}
